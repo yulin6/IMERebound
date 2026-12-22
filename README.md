@@ -13,7 +13,15 @@ A small macOS background helper that restores your previous input source after s
 | macOS 已自行恢复，或你选了另一个输入源 | 不再切换 |
 | 平时手动切到英文 | 保留手动选择，不强制使用中文 |
 
-## 安装与更新
+## 直接安装 · 无需 Xcode
+
+**[下载 IMERebound 1.0.0 通用安装包 (.dmg)](https://github.com/yulin6/IMERebound/releases/download/v1.0.0/IMERebound-1.0.0-macOS-universal.dmg)** · [发布说明和校验文件](https://github.com/yulin6/IMERebound/releases/tag/v1.0.0)
+
+支持 macOS 13 及以上，包含 Apple 芯片和 Intel 两种架构。打开磁盘映像，双击 **IMERebound Installer**，选择「安装或更新」。完成后推出映像即可。程序立即在后台运行，以后随当前用户登录自动启动。无需终端、管理员权限或开发工具。要卸载，再次打开安装器，选择「卸载」。
+
+> 此版本仅有本地 ad-hoc 签名，未经 Apple Developer ID 签名和公证。macOS 可能阻止首次打开。请确认下载来源并参阅 [Apple 的安全说明](https://support.apple.com/zh-cn/102445)，不要关闭系统安全保护。
+
+## 从源码安装与更新（可选）
 
 需要 macOS 图形登录会话，以及 Xcode 或 Command Line Tools 提供的 Swift 编译器。运行 `xcrun swiftc --version` 可检查编译环境。若缺少工具，运行 `xcode-select --install` 并完成系统安装提示。
 

@@ -4,7 +4,15 @@
 
 Restore the input source you used before a password field, even if you switch apps before leaving the field. IMERebound runs in your macOS login session without a Dock or menu bar icon.
 
-## Install or update
+## Install without Xcode
+
+[Download the universal macOS installer (.dmg)](https://github.com/yulin6/IMERebound/releases/download/v1.0.0/IMERebound-1.0.0-macOS-universal.dmg) · [Release notes and checksum](https://github.com/yulin6/IMERebound/releases/tag/v1.0.0)
+
+For macOS 13 or later on Apple silicon or Intel. Open the disk image, double-click **IMERebound Installer**, choose **Install or update**, then eject the image. The helper runs immediately and at login. No Terminal, administrator privileges or developer tools required. Reopen the installer and select **Uninstall** to remove it.
+
+> Ad-hoc signed only, without Developer ID signing or Apple notarization. Gatekeeper may block first launch. Verify the download source and review [Apple’s security guidance](https://support.apple.com/en-us/102445). Do not disable system security protections.
+
+## Build from source (optional)
 
 Download and extract the repository ZIP or clone it. You need a graphical macOS session and a Swift compiler from Xcode or the Command Line Tools (`xcode-select --install`). Run from the repository root:
 
